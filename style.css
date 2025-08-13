@@ -1,0 +1,37 @@
+h1 {
+    font-family: sans-serif;
+}
+
+
+p {
+    font-family: fantasy;
+}
+
+th, td {
+  padding: 30px;
+  text-align: centre;
+}
+th {
+    background-color: #71c101;
+    color: #333;
+}
+tr:nth-child(odd) {
+    background-color:#69c395;
+}
+tr:hover {
+    background-color: #e0e0e0;
+}
+td {
+    font-weight: bold;
+    text-align: center;
+}
+table {
+  table-layout: fixed;
+  width: 100%;
+  min-width: 1000px;
+  margin: 0 auto;
+  border-collapse: collapse;
+   
+}
+
+ 
